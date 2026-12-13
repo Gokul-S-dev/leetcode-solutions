@@ -33,7 +33,7 @@ class Solution {
 
 
         int maxVal = Integer.MIN_VALUE;
-        while(head.next!=null){
+        while(head1!=null){
             int maxi = head.val+head1.val;
             maxVal=Math.max(maxi,maxVal);
             head=head.next;
