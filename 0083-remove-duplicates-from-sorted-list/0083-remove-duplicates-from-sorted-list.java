@@ -10,26 +10,15 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        LinkedHashSet<Integer> set = new LinkedHashSet<>();
         ListNode temp=head;
-        if(head==null){
-            return head;
+        if(head==null) return head;
+        while(temp.next!=null){
+            if(temp.val==temp.next.val){
+                temp.next=temp.next.next;
+            }else{
+                temp=temp.next;
+            }
         }
-        while(temp!=null){
-            set.add(temp.val);
-            temp=temp.next;
-        }
-        temp=head;
-        ListNode prev= null;
-        while(!set.isEmpty()){
-            temp.val=set.removeFirst();
-            prev=temp;
-            temp=temp.next;
-
-        }
-        prev.next=null;
-        
-        
         return head;
         
     }
