@@ -239,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1108-defanging-an-ip-address) |
+| [1328-break-a-palindrome](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0680-valid-palindrome-ii](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
+| [1328-break-a-palindrome](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1328-break-a-palindrome) |
 ## Hash Table
 |  |
 | ------- |
