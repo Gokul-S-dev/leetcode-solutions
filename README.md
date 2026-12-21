@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
 | [0476-number-complement](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0476-number-complement) |
+| [0784-letter-case-permutation](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Recursion
 |  |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [0784-letter-case-permutation](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -525,4 +527,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0078-subsets) |
+| [0784-letter-case-permutation](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
