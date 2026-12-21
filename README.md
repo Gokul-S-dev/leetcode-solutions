@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2257-count-unguarded-cells-in-the-grid](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0067-add-binary) |
+| [2257-count-unguarded-cells-in-the-grid](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0695-max-area-of-island](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0695-max-area-of-island) |
+| [2257-count-unguarded-cells-in-the-grid](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 ## Interactive
 |  |
 | ------- |
