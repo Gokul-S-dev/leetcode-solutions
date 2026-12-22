@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0817-linked-list-components](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0445-add-two-numbers-ii) |
+| [0817-linked-list-components](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0817-linked-list-components) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0791-custom-sort-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0817-linked-list-components](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0817-linked-list-components) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
