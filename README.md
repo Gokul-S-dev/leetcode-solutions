@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0414-third-maximum-number](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0791-custom-sort-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## String
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0784-letter-case-permutation](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0784-letter-case-permutation) |
+| [0791-custom-sort-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [0791-custom-sort-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
