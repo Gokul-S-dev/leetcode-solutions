@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0817-linked-list-components](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
+| [0890-find-and-replace-pattern](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0890-find-and-replace-pattern) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0784-letter-case-permutation](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0784-letter-case-permutation) |
 | [0791-custom-sort-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0791-custom-sort-string) |
+| [0890-find-and-replace-pattern](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0890-find-and-replace-pattern) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0791-custom-sort-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0791-custom-sort-string) |
 | [0817-linked-list-components](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0817-linked-list-components) |
+| [0890-find-and-replace-pattern](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0890-find-and-replace-pattern) |
 | [0929-unique-email-addresses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0929-unique-email-addresses) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
