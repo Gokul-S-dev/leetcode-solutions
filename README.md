@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [2405-optimal-partition-of-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 ## Linked List
 |  |
 | ------- |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1328-break-a-palindrome](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1328-break-a-palindrome) |
+| [2405-optimal-partition-of-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2405-optimal-partition-of-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
 ## Binary Search
 |  |
 | ------- |
