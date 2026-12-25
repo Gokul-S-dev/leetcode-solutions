@@ -1,15 +1,15 @@
 class Solution {
     public void reverseString(char[] s) {
-        int low=0;
-        int high = s.length-1;
-        while(low<=high){
-            char temp = s[low];
-            s[low]=s[high];
-            s[high]=temp;
-
-            low++;
-            high--;
+        helper(s,0,s.length-1);
+    }
+    public void helper(char[] s,int l,int r){
+        if(l>=r){
+            return;
         }
-        
+        char temp = s[l];
+        s[l] = s[r];
+        s[r] = temp;
+        helper(s,l+1,r-1);
+
     }
 }
