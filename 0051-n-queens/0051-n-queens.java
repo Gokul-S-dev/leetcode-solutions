@@ -1,15 +1,9 @@
 class Solution {
     public boolean isSafe(int row,int col,int n, char[][]board){
-        int i=row-1;
-        while(i>=0){
-            if(board[i][col]=='Q'){
-                return false;
-            }
-            i--;
-        }
 
-         i=row-1;
-         int j=col-1;
+        // upper diagonal 
+        int i=row-1;
+        int j=col-1;
         while(i>=0 && j>=0){
             if(board[i][j]=='Q'){
                 return false;
@@ -17,15 +11,25 @@ class Solution {
             i--;
             j--;
         }
-        i=row-1;
-        j=col+1;
-        while(i>=0 && j<n){
-            if(board[i][j]=='Q'){
+
+          i=row-1;
+        while( i>=0){
+            if(board[i][col]=='Q'){
                 return false;
             }
-            i--;
-            j++;
+             i--;
         }
+    i = row - 1;
+    j = col + 1;
+
+    while (i >= 0 && j < n) {
+        if (board[i][j] == 'Q') {
+            return false;
+        }
+        i--;
+        j++;
+    }
+
         return true;
         
 
