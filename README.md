@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
+| [2942-find-words-containing-character](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2405-optimal-partition-of-string](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2405-optimal-partition-of-string) |
+| [2942-find-words-containing-character](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2942-find-words-containing-character) |
 ## Linked List
 |  |
 | ------- |
