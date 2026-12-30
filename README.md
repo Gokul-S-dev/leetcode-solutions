@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1002-find-common-characters) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1019-next-greater-node-in-linked-list) |
+| [1314-matrix-block-sum](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1706-where-will-the-ball-fall](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -427,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1314-matrix-block-sum](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Breadth-First Search
 |  |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0130-surrounded-regions) |
 | [0695-max-area-of-island](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0931-minimum-falling-path-sum](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/0931-minimum-falling-path-sum) |
+| [1314-matrix-block-sum](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1314-matrix-block-sum) |
 | [1706-where-will-the-ball-fall](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/1706-where-will-the-ball-fall) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/Gokul-S-dev/leetcode-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 ## Interactive
